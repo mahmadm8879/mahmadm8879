@@ -59,4 +59,4 @@
 ### Get in touch
 
 📧 [mohammedahmadmirza@gmail.com](mailto:mohammedahmadmirza@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/mohammed-ahmad-mirza-3abb81421)
-</b>
+<
