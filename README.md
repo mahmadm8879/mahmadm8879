@@ -4,7 +4,7 @@
 Building modern web and mobile applications, using AI-assisted development to deliver high-quality work faster.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Techno%20Core-Remote-1F3A5F?style=flat-square" alt="Techno Core, Remote">
+  <img src="https://img.shields.io/badge/Coders--Base--Solutions-Remote-1F3A5F?style=flat-square" alt="Coders-Base-Solutions, Remote">
   <img src="https://img.shields.io/badge/Experience-1.5%20Years-2B6CB0?style=flat-square" alt="1.5 years of experience">
   <img src="https://img.shields.io/badge/Location-Dera%20Ghazi%20Khan%2C%20Pakistan-4A5568?style=flat-square" alt="Location">
   <img src="https://img.shields.io/badge/Open%20to-Remote%20Roles-2F855A?style=flat-square" alt="Open to remote roles">
