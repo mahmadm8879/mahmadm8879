@@ -1,6 +1,6 @@
 <h1 align="center">Mohammed Ahmad Mirza</h1>
 
-<p align="center"><b>Full-Stack Software Engineer</b> · JavaScript &amp; TypeScript · React, Next.js, Node.js<br>
+<p align="center"><b>Full-Stack Software Engineer</b> · JavaScript &amp; TypeScript · Angular, React, Next.js, Node.js<br>
 Building modern web and mobile applications, using AI-assisted development to deliver high-quality work faster.</p>
 
 <p align="center">
@@ -19,7 +19,7 @@ Building modern web and mobile applications, using AI-assisted development to de
 
 ### 👨‍💻 What I do
 
-- **Front end:** responsive, user-friendly interfaces with **React** and **Next.js**
+- **Front end:** responsive, user-friendly interfaces with **Angular**, **React** and **Next.js**
 - **Back end & APIs:** secure **REST APIs**, OAuth/JWT authentication and background services with **Node.js**, Express.js, NestJS and FastAPI
 - **Databases:** design and optimization of **PostgreSQL** and **MongoDB**
 - **AI integration:** **OpenAI** and **Anthropic APIs** built into applications to power AI product features
@@ -38,6 +38,7 @@ Building modern web and mobile applications, using AI-assisted development to de
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <br>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
