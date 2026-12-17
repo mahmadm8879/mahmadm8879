@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Mohammed Ahmad Mirza 👋</h1>
-<p align="center"><b>Full-Stack Software Engineer</b> · JavaScript &amp; TypeScript · AI Automation</p>
+<p align="center"><b>Full-Stack Software Engineer</b> · JavaScript &amp; TypeScript · React, Next.js, Node.js</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohammed-ahmad-mirza-3abb81421">LinkedIn</a> ·
@@ -13,8 +13,8 @@
 - 💻 Full-Stack Software Engineer with **1.5 years** of experience, working remotely at **Techno Core**
 - 📍 Based in **Dera Ghazi Khan, Pakistan**
 - 🛠️ I build web applications end to end: React and Next.js on the front end, Node.js, Express, NestJS and FastAPI on the back end
-- 🤖 I integrate **OpenAI and Anthropic APIs** and build workflow automations with **n8n** and **Zapier**
-- 🌍 Open to **remote roles and internships**, and available to join immediately
+- 🤖 I integrate **OpenAI and Anthropic APIs** into web applications to build AI-powered features
+- 🌍 Open to **remote roles**, and available to join immediately
 
 ### Tech stack
 
@@ -42,12 +42,10 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-**AI & Automation**
+**AI Integration**
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
 
 ### GitHub stats
 
